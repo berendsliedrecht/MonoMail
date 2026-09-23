@@ -10,6 +10,7 @@ import com.fsck.k9.ui.account.accountUiDiModule
 import com.fsck.k9.ui.base.legacyUiBaseDiModule
 import com.fsck.k9.ui.choosefolder.chooseFolderUiDiModule
 import com.fsck.k9.ui.compose.composeDiModule
+import com.fsck.k9.ui.eink.einkUiModule
 import com.fsck.k9.ui.endtoend.endToEndUiDiModule
 import com.fsck.k9.ui.folders.foldersUiDiModule
 import com.fsck.k9.ui.identity.identityUiDiModule
@@ -35,6 +36,7 @@ val legacyUiDiModule = module {
         endToEndUiDiModule,
         foldersUiDiModule,
         messageListUiDiModule,
+        einkUiModule,
         manageFoldersUiDiModule,
         chooseFolderUiDiModule,
         contactsDiModule,
